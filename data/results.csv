@@ -1,0 +1,7 @@
+experiment,iterations,envs,seed,mean_reward,delta_reward,wall_seconds,lifts,successes,SR,delta_SR_pp,mean_distance_cm
+baseline,300,4096,1,870.4,0.0,1532.7,10,2,0.2,0,10.9977
+max_iters_150,150,4096,1,602.53,-267.87,804.2,0,0,0.0,-20,37.3676
+box_target_strong,300,4096,1,816.21,-54.19,1456.4,0,0,0.0,-20,36.7664
+qpos_strong,300,4096,1,4516.3,3645.9,1287.4,0,0,0.0,-20,36.7957
+box_target_weak,300,4096,1,636.83,-233.57,1448.2,0,0,0.0,-20,36.7957
+baseline_1001,1001,4096,1,1359.13,488.73,4787.2,10,10,1.0,80,1.1034
